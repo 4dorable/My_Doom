@@ -27,10 +27,12 @@ int	main(void)
 	while(!WindowShouldClose())
 	{
 		BeginDrawing();
-		ClearBackground(WHITE);
-		draw_grid();	
+		ClearBackground(BLACK);
+		//draw_grid();
 		update_entity(player);
-		draw_player(player);	
+		//draw_player(player);	
+		draw_ray(player);
+		draw_fov(player);
 		EndDrawing();
 	}
 	CloseWindow();
