@@ -18,6 +18,9 @@ typedef struct s_entity {
 #define screenWidth 645
 #define screenHeight 480
 
+#define TILE_WIDTH (screenWidth / WIDTH)
+#define TILE_HEIGHT (screenHeight / HEIGHT)
+
 void	update_entity(t_entity *entity);
 void	draw_grid();
 #endif

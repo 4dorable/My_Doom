@@ -1,7 +1,5 @@
 #include "doom.h"
 
-#define TILE_WIDTH screenWidth / WIDTH 
-#define TILE_HEIGHT screenHeight / HEIGHT 
 void	draw_grid(void)
 {
 	extern int grid[HEIGHT][WIDTH];
