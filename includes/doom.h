@@ -23,4 +23,6 @@ typedef struct s_entity {
 
 void	update_entity(t_entity *entity);
 void	draw_grid();
+void	draw_player(t_entity *player);
+
 #endif
