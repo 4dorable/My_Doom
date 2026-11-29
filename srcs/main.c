@@ -1,11 +1,5 @@
 #include "doom.h"
 
-#define HEIGHT 10
-#define WIDTH 15
-
-#define screenWidth 640
-#define screenHeight 480
-
 int grid[HEIGHT][WIDTH] =
 {
     {1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1},

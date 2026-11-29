@@ -1,3 +1,5 @@
+#ifndef DOOM_H
+#define DOOM_H
 #include <stdlib.h>
 #include <math.h>
 
@@ -10,4 +12,11 @@ typedef struct s_entity {
 	float rotation;
 } t_entity ;
 
+#define HEIGHT 10
+#define WIDTH  15
+
+#define screenWidth 640
+#define screenHeight 480
+
 void	update_entity(t_entity *entity);
+#endif
