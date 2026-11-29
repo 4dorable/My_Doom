@@ -15,7 +15,7 @@ typedef struct s_entity {
 #define HEIGHT 10
 #define WIDTH  15
 
-#define screenWidth 640
+#define screenWidth 645
 #define screenHeight 480
 
 void	update_entity(t_entity *entity);

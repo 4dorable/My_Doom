@@ -1,21 +1,27 @@
 #include "doom.h"
 
+#define TILE_WIDTH screenWidth / WIDTH 
+#define TILE_HEIGHT screenHeight / HEIGHT 
 void	draw_grid(void)
 {
 	extern int grid[HEIGHT][WIDTH];
 	int	x;
 	int	y;
-	
+	int pos_x;
+	int pos_y;
+
 	y = 0;
 	while (y < HEIGHT)
 	{
 		x = 0;
 		while (x < WIDTH)
 		{
-			if (grid[HEIGHT][WIDTH] == 1)
-				DrawRectangle(x, y, 100, 100, BLUE);
+			pos_x = x * TILE_WIDTH;
+			pos_y = y * TILE_HEIGHT;
+			if (grid[y][x] == 1)
+				DrawRectangle(pos_x, pos_y, TILE_WIDTH - 1, TILE_HEIGHT - 1, BLUE);
 			else 
-				DrawRectangle(x, y, 50, 50, BLACK);
+				DrawRectangle(pos_x, pos_y, TILE_WIDTH - 1, TILE_HEIGHT - 1, BLACK);
 			x++;
 		}
 		y++;

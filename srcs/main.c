@@ -27,7 +27,7 @@ int	main(void)
 	while(!WindowShouldClose())
 	{
 		BeginDrawing();
-		ClearBackground(BLACK);
+		ClearBackground(WHITE);
 		draw_grid();	
 		update_entity(player);
 		DrawCircleV((Vector2){player->x, player->y}, 3.0, RED); 
