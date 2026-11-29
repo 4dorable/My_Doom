@@ -1,17 +1,11 @@
 #include "doom.h"
 
-<<<<<<< HEAD
-=======
-#define TILE_WIDTH screenWidth / WIDTH 
-#define TILE_HEIGHT screenHeight / HEIGHT 
-
 void	draw_player(t_entity *player)
 {
 	DrawCircleV((Vector2){player->x, player->y}, 3.0, RED);
 	DrawLine(player->x, player->y, player->x + cosf(player->rotation) * 30, player->y + sinf(player->rotation) * 30, RED);
 }
 
->>>>>>> 36c785135d276d220454d15ed4229ace2166f98c
 void	draw_grid(void)
 {
 	extern int grid[HEIGHT][WIDTH];
