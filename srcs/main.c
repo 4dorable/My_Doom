@@ -1,7 +1,11 @@
 #include "../includes/raylib.h"
 #include <math.h>
 
-#define PI 3.14159
+#define HEIGHT 10
+#define WIDTH 15
+
+#define screenWidth 640
+#define screenHeight 480
 
 typedef  struct s_entity{
 	float x;
@@ -10,8 +14,6 @@ typedef  struct s_entity{
 }t_entity ;
 
 
-int width = 15;
-int height = 10;
 
 int grid[HEIGHT][WIDTH] =
 {
@@ -29,14 +31,13 @@ int grid[HEIGHT][WIDTH] =
 
 int	main(void)
 {
-	InitWindow(800, 450, "Bite Couille");
+	InitWindow(screenWidth, screenHeight, "Raycast");
 	SetTargetFPS(60);
 
 	while(!WindowShouldClose())
 	{
 		BeginDrawing();
 		ClearBackground(RAYWHITE);
-		DrawText("Bite et Couille", 190, 200, 20, LIGHTGRAY);
 		DrawPixel(133, 200, RED);
 		EndDrawing();
 	}
