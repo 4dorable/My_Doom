@@ -30,7 +30,7 @@ int	main(void)
 		ClearBackground(WHITE);
 		draw_grid();	
 		update_entity(player);
-		DrawCircleV((Vector2){player->x, player->y}, 3.0, RED); 
+		draw_player(player);	
 		EndDrawing();
 	}
 	CloseWindow();

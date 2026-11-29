@@ -2,6 +2,13 @@
 
 #define TILE_WIDTH screenWidth / WIDTH 
 #define TILE_HEIGHT screenHeight / HEIGHT 
+
+void	draw_player(t_entity *player)
+{
+	DrawCircleV((Vector2){player->x, player->y}, 3.0, RED);
+	DrawLine(player->x, player->y, player->x + cosf(player->rotation) * 30, player->y + sinf(player->rotation) * 30, RED);
+}
+
 void	draw_grid(void)
 {
 	extern int grid[HEIGHT][WIDTH];
