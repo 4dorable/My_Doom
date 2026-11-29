@@ -22,13 +22,13 @@ int	main(void)
 	t_entity *player;
 
 	player = malloc(sizeof(t_entity));
-	player->x = screenHeight / 2.0;
-	player->y = screenWidth / 2.0;
-	
+	player->x = screenWidth / 2.0;
+	player->y = screenHeight / 2.0;
 	while(!WindowShouldClose())
 	{
 		BeginDrawing();
 		ClearBackground(BLACK);
+		draw_grid();	
 		update_entity(player);
 		DrawCircleV((Vector2){player->x, player->y}, 3.0, RED); 
 		EndDrawing();

@@ -19,4 +19,5 @@ typedef struct s_entity {
 #define screenHeight 480
 
 void	update_entity(t_entity *entity);
+void	draw_grid();
 #endif
