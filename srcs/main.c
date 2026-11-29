@@ -1,19 +1,10 @@
-#include "../includes/raylib.h"
-#include <math.h>
+#include "doom.h"
 
 #define HEIGHT 10
 #define WIDTH 15
 
 #define screenWidth 640
 #define screenHeight 480
-
-typedef  struct s_entity{
-	float x;
-	float y;
-	float rotation;
-}t_entity ;
-
-
 
 int grid[HEIGHT][WIDTH] =
 {
@@ -34,11 +25,18 @@ int	main(void)
 	InitWindow(screenWidth, screenHeight, "Raycast");
 	SetTargetFPS(60);
 
+	t_entity *player;
+
+	player = malloc(sizeof(t_entity));
+	player->x = screenHeight / 2.0;
+	player->y = screenWidth / 2.0;
+	
 	while(!WindowShouldClose())
 	{
 		BeginDrawing();
-		ClearBackground(RAYWHITE);
-		DrawPixel(133, 200, RED);
+		ClearBackground(BLACK);
+		update_entity(player);
+		DrawCircleV((Vector2){player->x, player->y}, 3.0, RED); 
 		EndDrawing();
 	}
 	CloseWindow();

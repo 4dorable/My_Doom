@@ -10,7 +10,7 @@ typedef struct s_entity {
 
 void update_entity(t_entity *entity)
 {
-    float move_speed = 5.0f * GetFrameTime();
+    float move_speed = 100.0f * GetFrameTime();
     float rotation_speed = 2.0f * GetFrameTime();
 
 	if (IsKeyDown(KEY_W))
